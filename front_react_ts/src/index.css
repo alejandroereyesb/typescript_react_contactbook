@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+:root {
+  --roboto-font: 'Roboto', sans-serif;
+  --bg-gradient: radial-gradient(
+    circle,
+    rgba(177, 31, 244, 1) 0%,
+    rgba(84, 9, 150, 1) 100%
+  );
+  --title-color: #f6f3fb;
+  --color: #171a18;
+  --bg: #f1e5fe;
+  --bg-card: #fdfaff;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--roboto-font);
+  color: var(--color);
+  background-color: var(--bg);
+  padding-bottom: 3rem;
+  min-height: 100vh;
+  position: relative;
+}
+
+#root {
+  text-align: center;
+}
+
+h1 {
+  background: var(--bg-gradient);
+  padding: var(--spacing-md);
+  color: var(--title-color);
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+form {
+  margin-top: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+}
+
+form > div {
+  display: flex;
+  justify-content: space-around;
+  width: 30%;
+  margin: 0.25rem auto;
+}
+
+form > button {
+  width: 8rem;
+  margin: var(--spacing-sm) auto;
+  color: var(--title-color);
+  background: var(--bg-gradient);
+  border-radius: 5px;
+  border: none;
+  padding: var(--spacing-sm) 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+form > button:hover {
+  background: radial-gradient(
+    circle,
+    rgba(201, 83, 255, 1) 0%,
+    rgba(161, 83, 230, 1) 100%
+  );
+}
+
+input[type='text'],
+input[type='tel'],
+input[type='url'] {
+  width: 50%;
+}
+
+label {
+  padding: 0.063rem;
+  width: 50%;
+  text-align: left;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+
+.contact {
+  background-color: var(--bg-card);
+  border-radius: 5px;
+  padding: var(--spacing-lg);
+  box-shadow: 10px 10px 10px #deccca;
+  margin: 1rem;
+}
+
+.contact img {
+  border-radius: 100%;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+}
+
+footer {
+  background: var(--bg-gradient);
+  color: var(--title-color);
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 0.5rem 0;
+}
+
+@media only screen and (max-width: 1024px) {
+  form > div {
+    width: 50%;
+  }
+}
+
+@media only screen and (max-width: 426px) {
+  label {
+    font-size: 0.7rem;
+  }
+
+  form > div {
+    width: 90%;
+  }
+}
